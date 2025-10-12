@@ -1,4 +1,4 @@
-package javabasics;
+package ex_01_javabasics;
 
 public class helloworld
 {
